@@ -11,7 +11,7 @@ on:
 
 jobs:
   release:
-    uses: wittdennis/pipelines/.github/workflows/cog-release.yaml@8e446d0d53b7fd16ee8c748c4d39bcc0fbe05340 # 2.0.82
+    uses: wittdennis/pipelines/.github/workflows/cog-release.yaml@4c337131d1401d31b45db879f9b0ce42a3dad688 # 2.0.84
     with:
       version: ${{ inputs.version }}
     secrets:
