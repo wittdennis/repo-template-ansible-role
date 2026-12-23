@@ -6,6 +6,6 @@ on:
 
 jobs:
   publish:
-    uses: wittdennis/pipelines/.github/workflows/ansible-galaxy-publish.yaml@8e446d0d53b7fd16ee8c748c4d39bcc0fbe05340 # 2.0.82
+    uses: wittdennis/pipelines/.github/workflows/ansible-galaxy-publish.yaml@4c337131d1401d31b45db879f9b0ce42a3dad688 # 2.0.84
     secrets:
       galaxy-api-token: ${{ secrets.ANSIBLE_GALAXY_API_KEY }}
